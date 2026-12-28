@@ -1,0 +1,28 @@
+# Données (retéléchargées par le notebook)
+data/HAPT/
+
+# Journaux TensorBoard (si vous les mettez dans le projet)
+logs/
+runs/
+
+# Modèles sauvegardés
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
